@@ -788,7 +788,39 @@
 
 (xy 0.762 1.27)) (stroke (width 0) (type default)) (fill (type outline)))) 
 
-(symbol "VS_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))) 
+(symbol "VS_1_1" (pin power_in line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) (embedded_fonts no)) 
+
+(symbol "power:PWR_FLAG" (power global) (pin_numbers (hide yes)) (pin_names (offset 0) (hide yes)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
+
+(property "Reference" "#FLG" (at 0 1.905 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "PWR_FLAG" (at 0 3.81 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Footprint" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "Special symbol for telling ERC where power comes from" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(property "ki_keywords" "flag power" (at 0 0 0) (show_name no) (do_not_autoplace no) (hide yes) (effects (font (size 1.27 1.27)))) 
+
+(symbol "PWR_FLAG_0_0" (pin power_out line (at 0 0 90) (length 0) (name "" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))) 
+
+(symbol "PWR_FLAG_0_1" 
+
+(polyline (pts 
+
+(xy 0 0) 
+
+(xy 0 1.27) 
+
+(xy -1.016 1.905) 
+
+(xy 0 2.54) 
+
+(xy 1.016 1.905) 
+
+(xy 0 1.27)) (stroke (width 0) (type default)) (fill (type none)))) (embedded_fonts no))) 
 
 (rectangle (start 15.24 121.92) (end 105.41 196.85) (stroke (width 0) (type dash) (color 34 255 52 1)) (fill (type none)) (uuid "216fbb50-cb8a-4a2d-83f0-6d549ce12463")) 
 
@@ -904,7 +936,7 @@
 
 (junction (at 86.36 135.89) (diameter 0) (color 0 0 0 0) (uuid "f288dd13-a442-4b52-b40e-1e81db386d25")) 
 
-(junction (at 245.11 138.43) (diameter 0) (color 0 0 0 0) (uuid "f9167c4b-3d76-4dfd-b98f-d7014dec71b6")) (no_connect (at 163.83 138.43) (uuid "14252216-b685-4079-bf30-e8b4833af56f")) (no_connect (at 194.31 135.89) (uuid "168f5391-da57-43c8-94b6-506fe3559c27")) (no_connect (at 52.07 163.83) (uuid "2532ce2b-f33e-425e-8781-4a2f8cf70d05")) (no_connect (at 185.42 74.93) (uuid "2faeb055-47a5-4fbb-aba4-3d01680b483a")) (no_connect (at 194.31 146.05) (uuid "3baa957d-36ff-4f60-a10f-20e33f52f226")) (no_connect (at 185.42 67.31) (uuid "45466204-300c-4cd9-929a-9eb8790e2e8f")) (no_connect (at 86.36 189.23) (uuid "5ca733d4-7ab8-4426-a57c-9c7dafc2414c")) (no_connect (at 194.31 140.97) (uuid "698ffdf6-225b-4e4b-82ca-95479725a617")) (no_connect (at 163.83 148.59) (uuid "69c2ed0d-62b7-455a-8cec-f610b4299df5")) (no_connect (at 52.07 166.37) (uuid "76ebc330-cb8b-42c4-8b09-68da5eaae1a8")) (no_connect (at 86.36 184.15) (uuid "7fbc2112-bea3-4d53-a039-607c18fbf304")) (no_connect (at 194.31 143.51) (uuid "8e18064d-4b72-4c97-a4e9-4937b710e414")) (no_connect (at 185.42 62.23) (uuid "8ec019f0-2aa2-44f3-9d2c-71dfddb88c37")) (no_connect (at 185.42 64.77) (uuid "9a3fb354-e886-488f-b607-4144eb0690cf")) (no_connect (at 185.42 72.39) (uuid "c0527833-6ce2-45f3-86fd-37127680d279")) (no_connect (at 194.31 148.59) (uuid "de3c4c7e-ad10-4246-bebf-73518a5b1f2a")) (no_connect (at 57.15 204.47) (uuid "efbae776-23cd-496a-894f-7b51b4f53978")) (no_connect (at 215.9 143.51) (uuid "f11dda94-8db9-476a-9c25-49aaef40a52c")) (no_connect (at 194.31 138.43) (uuid "f2150554-0dfc-48f1-8cd5-23a3d10d94be")) (no_connect (at 185.42 69.85) (uuid "faf9561b-4a91-49a3-a4f2-bc2c52194580")) 
+(junction (at 245.11 138.43) (diameter 0) (color 0 0 0 0) (uuid "f9167c4b-3d76-4dfd-b98f-d7014dec71b6")) (no_connect (at 163.83 138.43) (uuid "14252216-b685-4079-bf30-e8b4833af56f")) (no_connect (at 194.31 135.89) (uuid "168f5391-da57-43c8-94b6-506fe3559c27")) (no_connect (at 52.07 163.83) (uuid "2532ce2b-f33e-425e-8781-4a2f8cf70d05")) (no_connect (at 185.42 74.93) (uuid "2faeb055-47a5-4fbb-aba4-3d01680b483a")) (no_connect (at 194.31 146.05) (uuid "3baa957d-36ff-4f60-a10f-20e33f52f226")) (no_connect (at 185.42 67.31) (uuid "45466204-300c-4cd9-929a-9eb8790e2e8f")) (no_connect (at 86.36 189.23) (uuid "5ca733d4-7ab8-4426-a57c-9c7dafc2414c")) (no_connect (at 194.31 140.97) (uuid "698ffdf6-225b-4e4b-82ca-95479725a617")) (no_connect (at 163.83 148.59) (uuid "69c2ed0d-62b7-455a-8cec-f610b4299df5")) (no_connect (at 52.07 166.37) (uuid "76ebc330-cb8b-42c4-8b09-68da5eaae1a8")) (no_connect (at 86.36 184.15) (uuid "7fbc2112-bea3-4d53-a039-607c18fbf304")) (no_connect (at 194.31 143.51) (uuid "8e18064d-4b72-4c97-a4e9-4937b710e414")) (no_connect (at 185.42 62.23) (uuid "8ec019f0-2aa2-44f3-9d2c-71dfddb88c37")) (no_connect (at 185.42 64.77) (uuid "9a3fb354-e886-488f-b607-4144eb0690cf")) (no_connect (at 185.42 72.39) (uuid "c0527833-6ce2-45f3-86fd-37127680d279")) (no_connect (at 194.31 148.59) (uuid "de3c4c7e-ad10-4246-bebf-73518a5b1f2a")) (no_connect (at 215.9 143.51) (uuid "f11dda94-8db9-476a-9c25-49aaef40a52c")) (no_connect (at 194.31 138.43) (uuid "f2150554-0dfc-48f1-8cd5-23a3d10d94be")) (no_connect (at 185.42 69.85) (uuid "faf9561b-4a91-49a3-a4f2-bc2c52194580")) 
 
 (wire (pts 
 
@@ -1067,12 +1099,6 @@
 (xy 175.26 30.48) 
 
 (xy 175.26 31.75)) (stroke (width 0) (type default)) (uuid "161f19fc-4c2d-4814-b03b-948c49e42194")) 
-
-(wire (pts 
-
-(xy 29.21 172.72) 
-
-(xy 29.21 173.99)) (stroke (width 0) (type default)) (uuid "162a0c73-c51a-4b1c-a2cc-bfc5bf6c716f")) 
 
 (wire (pts 
 
@@ -3084,7 +3110,7 @@
 
 (property "Sheetname" "Driver1" (at 223.52 72.9484 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
 
-(property "Sheetfile" "Driver.kicad_sch" (at 223.52 103.4546 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "IN1" input (at 223.52 76.2 180) (uuid "b25d645c-035c-4eea-85b7-a6c34345353f") (effects (font (size 1.27 1.27)) (justify left))) (pin "IN2" input (at 223.52 78.74 180) (uuid "f2922811-e842-4482-b244-2b4add4f9921") (effects (font (size 1.27 1.27)) (justify left))) (pin "nSleep" input (at 223.52 83.82 180) (uuid "bec643b2-38b4-4852-b0fe-c59a5af5a00e") (effects (font (size 1.27 1.27)) (justify left))) (pin "OUT1" output (at 241.3 76.2 0) (uuid "6372a8ed-d06a-45b8-b629-e3cc37952cd3") (effects (font (size 1.27 1.27)) (justify right))) (pin "OUT2" output (at 241.3 78.74 0) (uuid "b0e66162-ab77-43b9-8229-71cacc4e32a0") (effects (font (size 1.27 1.27)) (justify right))) (pin "nFault" output (at 241.3 81.28 0) (uuid "cabc9a03-7716-44c6-91aa-38bebb9896ef") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "3"))))) (sheet (at 281.94 72.39) (size 12.7 11.43) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "4635d6b0-556e-45d7-93c2-81fe97eb8977") 
+(property "Sheetfile" "Driver.kicad_sch" (at 223.52 103.4546 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "IN1" input (at 223.52 76.2 180) (uuid "b25d645c-035c-4eea-85b7-a6c34345353f") (effects (font (size 1.27 1.27)) (justify left))) (pin "IN2" input (at 223.52 78.74 180) (uuid "f2922811-e842-4482-b244-2b4add4f9921") (effects (font (size 1.27 1.27)) (justify left))) (pin "nSleep" input (at 223.52 83.82 180) (uuid "bec643b2-38b4-4852-b0fe-c59a5af5a00e") (effects (font (size 1.27 1.27)) (justify left))) (pin "OUT1" output (at 241.3 76.2 0) (uuid "6372a8ed-d06a-45b8-b629-e3cc37952cd3") (effects (font (size 1.27 1.27)) (justify right))) (pin "OUT2" output (at 241.3 78.74 0) (uuid "b0e66162-ab77-43b9-8229-71cacc4e32a0") (effects (font (size 1.27 1.27)) (justify right))) (pin "nFault" output (at 241.3 81.28 0) (uuid "cabc9a03-7716-44c6-91aa-38bebb9896ef") (effects (font (size 1.27 1.27)) (justify right))) (pin "IPROPI" output (at 241.3 83.82 0) (uuid "d8f6b5ab-1be0-45ee-a5fa-df5f1b8244e2") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "3"))))) (sheet (at 281.94 72.39) (size 12.7 11.43) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "4635d6b0-556e-45d7-93c2-81fe97eb8977") 
 
 (property "Sheetname" "Sensor_corriente" (at 281.94 71.6784 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
 
@@ -3092,7 +3118,7 @@
 
 (property "Sheetname" "Driver" (at 223.52 32.3084 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
 
-(property "Sheetfile" "Driver.kicad_sch" (at 223.52 62.8146 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "IN1" input (at 223.52 35.56 180) (uuid "0517311c-98e8-4d8e-ba50-1e9c77247aae") (effects (font (size 1.27 1.27)) (justify left))) (pin "IN2" input (at 223.52 38.1 180) (uuid "81ad2813-a61b-44dc-8a81-be0b2138949c") (effects (font (size 1.27 1.27)) (justify left))) (pin "nSleep" input (at 223.52 43.18 180) (uuid "eb61bfc1-054f-4189-a804-67c9a12d7484") (effects (font (size 1.27 1.27)) (justify left))) (pin "OUT1" output (at 241.3 35.56 0) (uuid "449d148c-a4c7-4617-98ce-91c1990bbc07") (effects (font (size 1.27 1.27)) (justify right))) (pin "OUT2" output (at 241.3 38.1 0) (uuid "ad67e932-4401-4770-b0fb-cce07a4d020e") (effects (font (size 1.27 1.27)) (justify right))) (pin "nFault" output (at 241.3 40.64 0) (uuid "6d3a85fb-08fa-4001-94d9-35cd0c99fe2a") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "2"))))) (sheet (at 279.4 34.29) (size 12.7 13.97) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "74b89917-8e6c-4c56-bfc0-8d20ce941355") 
+(property "Sheetfile" "Driver.kicad_sch" (at 223.52 62.8146 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "IN1" input (at 223.52 35.56 180) (uuid "0517311c-98e8-4d8e-ba50-1e9c77247aae") (effects (font (size 1.27 1.27)) (justify left))) (pin "IN2" input (at 223.52 38.1 180) (uuid "81ad2813-a61b-44dc-8a81-be0b2138949c") (effects (font (size 1.27 1.27)) (justify left))) (pin "nSleep" input (at 223.52 43.18 180) (uuid "eb61bfc1-054f-4189-a804-67c9a12d7484") (effects (font (size 1.27 1.27)) (justify left))) (pin "OUT1" output (at 241.3 35.56 0) (uuid "449d148c-a4c7-4617-98ce-91c1990bbc07") (effects (font (size 1.27 1.27)) (justify right))) (pin "OUT2" output (at 241.3 38.1 0) (uuid "ad67e932-4401-4770-b0fb-cce07a4d020e") (effects (font (size 1.27 1.27)) (justify right))) (pin "nFault" output (at 241.3 40.64 0) (uuid "6d3a85fb-08fa-4001-94d9-35cd0c99fe2a") (effects (font (size 1.27 1.27)) (justify right))) (pin "IPROPI" output (at 241.3 43.18 0) (uuid "32fd55a5-edfb-4a2f-a5ca-396cecfd2a4e") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "2"))))) (sheet (at 279.4 34.29) (size 12.7 13.97) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "74b89917-8e6c-4c56-bfc0-8d20ce941355") 
 
 (property "Sheetname" "Sensor_voltaje" (at 279.4 33.5784 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
 
@@ -3330,4 +3356,234 @@
 
 (label "I2C_SDA_CH3" (at 205.74 107.95 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid e3bdbcc8-0299-4fdf-a3d2-9b7c587ac176)) 
 
-(label "I2C_SCL_CH3" (at 213.36 107.95 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 2e0b05a5-b245-4c97-a829-54526f81a349)))
+(label "I2C_SCL_CH3" (at 213.36 107.95 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 2e0b05a5-b245-4c97-a829-54526f81a349)) 
+
+(label "DRV1_IPROPI" (at 67.31 66.04 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 8c2c6441-5ded-4ae9-9750-19e6280e5e44)) 
+
+(label "DRV2_IPROPI" (at 67.31 68.58 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid f2738ea8-ad2b-4cea-8e33-b3db2b65eecf)) 
+
+(label "DRV1_nFAULT" (at 67.31 71.12 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid ab7f7480-80b0-44bd-9ad2-1207af51ce78)) 
+
+(label "DRV2_nFAULT" (at 67.31 73.66 180.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid 6098d7c7-d2ab-4811-9553-122d7c6043a0)) 
+
+(label "DRV1_nFAULT" (at 241.3 40.64 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid c94a4b97-6653-4d0b-808c-d4c1795d0096)) 
+
+(label "DRV1_IPROPI" (at 241.3 43.18 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid fc4de72f-bfae-4d81-9697-c8c9aa4ab045)) 
+
+(label "DRV2_nFAULT" (at 241.3 81.28 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 77b44c2b-4289-447d-9b2a-3378a4cd3c8a)) 
+
+(label "DRV2_IPROPI" (at 241.3 83.82 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 9144b783-f931-4210-a1b6-79ae55576195)) 
+
+(symbol (lib_id "Device:C") (at 104.14 156.21 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "3094eadc-323f-4f75-b730-a39d4829ff3b") 
+
+(property "Reference" "C19" (at 107.48 154.94 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "100uF 50V" (at 104.14 158.75 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Capacitor_SMD:CP_Elec_10x10.5" (at 104.14 156.21 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 104.14 156.21 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 104.14 156.21 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "322e2ab0-17f5-4e18-a184-fac738196d58")) (pin "2" (uuid "2257002f-2888-497f-b0af-c395bfda7174")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "C19") (unit 1))))) 
+
+(symbol (lib_id "power:GND") (at 104.14 160.02 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "59e6a8c0-e205-4233-957d-3cce7befd143") 
+
+(property "Reference" "#PWR93" (at 107.48 160.02 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "GND" (at 107.48 162.56000000000003 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 104.14 160.02 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 104.14 160.02 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 104.14 160.02 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "e909d07c-89de-48a9-bf3d-06d20f3df9b8")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR93") (unit 1))))) 
+
+(symbol (lib_id "Device:C") (at 236.22 133.35 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "3f5d967d-b3cd-4cd3-8f3c-35fb77be8007") 
+
+(property "Reference" "C20" (at 239.56 132.07999999999998 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Value" "0.1uF" (at 239.56 134.62 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" (at 236.22 133.35 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 236.22 133.35 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 236.22 133.35 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "171f70f5-67e2-444c-b034-23670156a528")) (pin "2" (uuid "4d143e95-52ad-4713-8ed1-1675d9b38b05")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "C20") (unit 1))))) 
+
+(symbol (lib_id "power:+3V3") (at 236.22 129.54 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "977df7df-3622-41a2-8b9b-846458d43095") 
+
+(property "Reference" "#PWR94" (at 239.56 126.99999999999999 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "+3V3" (at 239.56 129.54 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 236.22 129.54 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "b04e02b0-299d-4945-8157-eda14ffd049f")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR94") (unit 1))))) 
+
+(wire (pts 
+
+(xy 236.22 137.16) 
+
+(xy 242.57 137.16)) (stroke (width 0) (type default)) (uuid 8b218bed-0371-4758-a471-b5560a1ff0b4)) 
+
+(symbol (lib_id "power:GND") (at 242.57 137.16 180.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "e4eb00f0-384b-47fb-b683-9cc3facd4032") 
+
+(property "Reference" "#PWR95" (at 245.91 134.61999999999998 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "GND" (at 245.91 137.16 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 242.57 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 242.57 137.16 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 242.57 137.16 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "d45ff628-2297-4872-9584-be8cf269479c")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR95") (unit 1))))) (no_connect (at 67.31 76.2) (uuid 3e9ba884-92bb-4987-a28a-99ec867d9a51)) (no_connect (at 67.31 83.82) (uuid a9d0d402-d66d-422f-9117-95c9bc4e6557)) (no_connect (at 67.31 88.9) (uuid 93e72e87-cbb4-46bd-a90a-089907f5faa1)) (no_connect (at 97.79 58.42) (uuid 5b5cbbf6-1d63-437f-9667-ea4e1729dda8)) (no_connect (at 97.79 60.96) (uuid 6c366348-b314-4445-a191-ce693edb5000)) (no_connect (at 97.79 73.66) (uuid 066400a6-0635-4abf-a0ee-cb3dcee0c9a3)) (no_connect (at 97.79 76.2) (uuid 2084c090-e847-42eb-ba5f-ba66e9588908)) (no_connect (at 97.79 78.74) (uuid 7b078686-98cf-4811-b1c2-ffc4c4ee73bb)) (no_connect (at 97.79 81.28) (uuid fd91a398-7bba-4846-b835-cdd2feb24985)) (no_connect (at 97.79 91.44) (uuid a1d2d625-6df7-4a1c-93df-9435ec8c880e)) (no_connect (at 97.79 93.98) (uuid 5a2d405d-5d88-440d-8e6c-07929643eab7)) (no_connect (at 97.79 96.52) (uuid 8dcb1c58-1b39-4638-848a-a630276fc3c4)) (no_connect (at 97.79 99.06) (uuid 1172c976-4ef8-45b7-a36f-b01fc6514a0b)) 
+
+(symbol (lib_id "power:VBUS") (at 104.14 152.4 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "a6804a64-8516-497f-8144-dc7df5af0f34") 
+
+(property "Reference" "#PWR96" (at 104.14 156.21 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "VBUS" (at 106.68 151.1299 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 104.14 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 104.14 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "Power symbol creates a global label with name \"VBUS\"" (at 104.14 152.4 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "41e3b243-b6a4-431c-8525-3f08fcef2410")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR053") (unit 1))))) 
+
+(symbol (lib_id "power:GND") (at 15.24 101.6 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "fbae5a2f-c7b2-459c-9aa4-f5143b32aeef") 
+
+(property "Reference" "#PWR97" (at 18.580000000000002 101.60000000000001 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "GND" (at 18.580000000000002 104.14 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 101.6 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 101.6 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 101.6 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "dd80b22c-608c-439a-87b4-3947d2a215c5")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR97") (unit 1))))) 
+
+(symbol (lib_id "power:PWR_FLAG") (at 15.24 101.6 180.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "6e93444d-e8eb-4545-ad4b-4fc3ba0ff507") 
+
+(property "Reference" "#PWR98" (at 18.58 101.60000000000001 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "PWR_FLAG" (at 17.78 101.6 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 101.6 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 101.6 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 101.6 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "870f41a0-9972-4765-a8f8-9460c25a2284")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR98") (unit 1))))) 
+
+(symbol (lib_id "power:+3V3") (at 15.24 106.68 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "0e446e96-2708-40d8-a536-e3b8ac5d039f") 
+
+(property "Reference" "#PWR99" (at 18.58 104.14 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "+3V3" (at 18.58 106.67999999999999 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 106.68 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "0e1882a9-0cda-4fc5-b393-1196a56339dd")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR99") (unit 1))))) 
+
+(symbol (lib_id "power:PWR_FLAG") (at 15.24 106.68 180.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "fffa2d91-7d17-4ab6-9521-290547a3d33e") 
+
+(property "Reference" "#PWR100" (at 18.58 106.68 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "PWR_FLAG" (at 18.58 109.22 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 106.68 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 106.68 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "08b84fef-4561-4b08-898b-9f2017bf03bb")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR100") (unit 1))))) 
+
+(wire (pts 
+
+(xy 15.24 111.76) 
+
+(xy 17.78 111.76)) (stroke (width 0) (type default)) (uuid 77c64df5-b22b-4efe-82b8-05d25cdd84a0)) 
+
+(label "5VUSB" (at 17.78 111.76 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid 1640521d-b603-438a-9705-b90ea1bde368)) 
+
+(symbol (lib_id "power:PWR_FLAG") (at 15.24 111.76 90.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "9bdb2d9f-811d-4f42-ba59-6989774027c1") 
+
+(property "Reference" "#PWR101" (at 17.31 110.49 90.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "PWR_FLAG" (at 12.7 111.76 90.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 111.76 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 111.76 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "d1f7f375-3edf-4c4f-abdf-69292ae1253c")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR101") (unit 1))))) 
+
+(wire (pts 
+
+(xy 15.24 116.84) 
+
+(xy 17.78 116.84)) (stroke (width 0) (type default)) (uuid aa3df37a-0ffd-4d0a-aef6-dfba4d63096c)) 
+
+(label "5V" (at 17.78 116.84 0.0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid c91a726d-9621-4b17-9665-32f3fb9018e6)) 
+
+(symbol (lib_id "power:PWR_FLAG") (at 15.24 116.84 90.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "c7838f58-fbff-4880-a896-2fdf68e88eae") 
+
+(property "Reference" "#PWR102" (at 17.31 115.57000000000001 90.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "PWR_FLAG" (at 10.16 116.84 90.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 116.84 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 116.84 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 116.84 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "f1ddd173-32e7-4ad9-9a37-4e85c1e9aa8c")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR102") (unit 1))))) 
+
+(symbol (lib_id "power:PWR_FLAG") (at 15.24 121.92 180.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "2a24c334-2576-43ec-978b-efe7db02d573") 
+
+(property "Reference" "#PWR103" (at 18.58 121.92 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "PWR_FLAG" (at 18.58 124.46 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 121.92 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 121.92 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 121.92 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "978f9626-5723-40d8-902d-17b7ac2573b5")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR103") (unit 1))))) 
+
+(symbol (lib_id "power:PWR_FLAG") (at 15.24 127.0 180.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "88355f8e-7e57-4124-8b4f-c409f686821a") 
+
+(property "Reference" "#PWR104" (at 18.58 126.99999999999999 0.0) (effects (font (size 1.27 1.27)) (justify left) hide)) 
+
+(property "Value" "PWR_FLAG" (at 18.58 129.54 0.0) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 127.0 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Datasheet" "" (at 15.24 127.0 0) (effects (font (size 1.27 1.27)) hide)) 
+
+(property "Description" "" (at 15.24 127.0 0) (effects (font (size 1.27 1.27)) hide)) (pin "1" (uuid "4b306433-a44e-46da-a7b4-4ad72bdf059e")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR104") (unit 1))))) 
+
+(symbol (lib_id "power:VBUS") (at 15.24 121.92 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "aefd00cd-baf5-4995-a364-0d086ac25b93") 
+
+(property "Reference" "#PWR105" (at 15.24 125.73 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "VBUS" (at 17.78 120.6499 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 15.24 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "Power symbol creates a global label with name \"VBUS\"" (at 15.24 121.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "c8902c97-ea38-40b9-95ba-873093c0ee68")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR053") (unit 1))))) 
+
+(symbol (lib_id "power:VS") (at 15.24 127.0 0.0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (fields_autoplaced yes) (uuid "c30dbf1b-a5ec-4aef-92e7-58ba8d90cde9") 
+
+(property "Reference" "#PWR106" (at 19.05 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Value" "VM" (at 11.43 126.9999 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) 
+
+(property "Footprint" "" (at 15.24 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Datasheet" "" (at 15.24 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+
+(property "Description" "Power symbol creates a global label with name \"VS\"" (at 15.24 127.0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "931e8254-6f9b-42ae-bb93-1e5098d008ef")) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (reference "#PWR062") (unit 1))))))
