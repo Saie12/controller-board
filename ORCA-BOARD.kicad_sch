@@ -1,4 +1,4 @@
-(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "3925f241-e926-4f70-884f-69ec72b5e7de") (paper "A3") (title_block (title "ORCA BOARD") (date "2026-08-27") (rev "V.1.0.0") (company "L.A.A, J.F.A, F.G") (comment 1 "Felipe Gutiérrez Apráez") (comment 2 "Juan Felipe Ángulo") (comment 3 "Luis Ángel Aristizabal")) (lib_symbols 
+(kicad_sch (version 20260306) (generator "eeschema") (generator_version "10.0") (uuid "3925f241-e926-4f70-884f-69ec72b5e7de") (paper "A3") (title_block (title "Controller Board") (date "2026-08-27") (rev "V.1.0.0") (company "L.A.A, J.F.A, F.G") (comment 1 "Felipe Gutiérrez Apráez") (comment 2 "Juan Felipe Ángulo") (comment 3 "Luis Ángel Aristizabal")) (lib_symbols 
 
 (symbol "2026-09-08_16-07-31:TPD4E001DBVR" (pin_names (offset 0.254)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) 
 
@@ -848,29 +848,29 @@
 
 (text "Drivers" (exclude_from_sim no) (at 218.059 25.908 0) (effects (font (size 2.54 2.54))) (uuid "451e9ddd-e201-4198-9609-c5dfc149945f")) 
 
-(text "USB-IN + EDCn" (exclude_from_sim no) (at 35.052 125.222 0) (effects (font (size 2.54 2.54))) (uuid "4820931b-e2eb-4220-a971-22d3609e67d0")) 
+(text "USB-IN + ESD" (exclude_from_sim no) (at 35.052 125.222 0) (effects (font (size 2.54 2.54))) (uuid "4820931b-e2eb-4220-a971-22d3609e67d0")) 
 
 (text "ESP-32-S3-WROOM-1" (exclude_from_sim no) (at 42.926 27.178 0) (effects (font (size 2.54 2.54))) (uuid "7afd0488-beea-48aa-9510-3fe71985d3e4")) 
 
-(text "5V-3V3 BUCKn" (exclude_from_sim no) (at 123.444 164.592 0) (effects (font (size 2.54 2.54))) (uuid "7d1d37a2-b4cc-42d9-b3d9-fd53b991a4f8")) 
+(text "5V-3.3V LDO" (exclude_from_sim no) (at 123.444 164.592 0) (effects (font (size 2.54 2.54))) (uuid "7d1d37a2-b4cc-42d9-b3d9-fd53b991a4f8")) 
 
-(text "MuX Servosn" (exclude_from_sim no) (at 189.992 165.608 0) (effects (font (size 2.54 2.54))) (uuid "830fe121-7eba-427a-b371-23a448c5f175")) 
+(text "Servo Mux" (exclude_from_sim no) (at 189.992 165.608 0) (effects (font (size 2.54 2.54))) (uuid "830fe121-7eba-427a-b371-23a448c5f175")) 
 
-(text "Sensor de Corrienten" (exclude_from_sim no) (at 286.258 63.246 0) (effects (font (size 2.54 2.54))) (uuid "9b7951cf-885f-4093-bff9-c87571acf204")) 
+(text "Current Sensor" (exclude_from_sim no) (at 286.258 63.246 0) (effects (font (size 2.54 2.54))) (uuid "9b7951cf-885f-4093-bff9-c87571acf204")) 
 
-(text "I2C MuXn" (exclude_from_sim no) (at 153.924 25.908 0) (effects (font (size 2.54 2.54))) (uuid "9dc08d26-9f7b-41bf-97a7-9b298557469b")) 
+(text "I2C Mux" (exclude_from_sim no) (at 153.924 25.908 0) (effects (font (size 2.54 2.54))) (uuid "9dc08d26-9f7b-41bf-97a7-9b298557469b")) 
 
-(text "Sensor de Voltaje" (exclude_from_sim no) (at 284.988 27.686 0) (effects (font (size 2.54 2.54))) (uuid "b23daf53-72f2-4f2d-8903-1c135b9a150d")) 
+(text "Voltage Sensor" (exclude_from_sim no) (at 284.988 27.686 0) (effects (font (size 2.54 2.54))) (uuid "b23daf53-72f2-4f2d-8903-1c135b9a150d")) 
 
 (text "FELIPEn" (exclude_from_sim no) (at 136.398 116.84 0) (effects (font (size 2.54 2.54) (color 33 255 36 1))) (uuid "bdb0b2c0-31f4-4b8e-83d9-977d4cb219e9")) 
 
-(text "POWER (Vbat - 5V n| Vm)n" (exclude_from_sim no) (at 127.254 128.524 0) (effects (font (size 2.54 2.54))) (uuid "e11b7a4c-0218-4aac-878a-459453810ca1")) 
+(text "POWER (Vbat / 5V / VM)" (exclude_from_sim no) (at 127.254 128.524 0) (effects (font (size 2.54 2.54))) (uuid "e11b7a4c-0218-4aac-878a-459453810ca1")) 
 
 (text "FELIPEn" (exclude_from_sim no) (at 255.778 116.84 0) (effects (font (size 2.54 2.54) (color 33 255 36 1))) (uuid "ec059f87-738e-4ffa-83a7-ea4c8a511dc7")) 
 
-(text "CAN-Transcievern" (exclude_from_sim no) (at 208.788 125.222 0) (effects (font (size 2.54 2.54))) (uuid "ecf7e162-39c4-443b-8bb7-28567cef6e59")) 
+(text "CAN Transceiver" (exclude_from_sim no) (at 208.788 125.222 0) (effects (font (size 2.54 2.54))) (uuid "ecf7e162-39c4-443b-8bb7-28567cef6e59")) 
 
-(text "IMU-BNO085nn" (exclude_from_sim no) (at 163.322 127.2667 0) (effects (font (size 2.54 2.54))) (uuid "fcfe1a5b-4118-46bc-9689-cdab2d9ef9b2")) 
+(text "IMU - BNO085" (exclude_from_sim no) (at 163.322 127.2667 0) (effects (font (size 2.54 2.54))) (uuid "fcfe1a5b-4118-46bc-9689-cdab2d9ef9b2")) 
 
 (text_box "TODO:nAgregar entrada Bornera / XT-60 Entrada 5VDCnRevisar protecciones" (exclude_from_sim no) (at 137.16 198.12 0) (size 33.655 10.0822) (margins 0.9525 0.9525 0.9525 0.9525) (stroke (width 0) (type solid)) (fill (type none)) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "73846628-014f-4209-95e9-0571c3229c4c")) 
 
@@ -3112,7 +3112,7 @@
 
 (property "Sheetfile" "Driver.kicad_sch" (at 223.52 103.4546 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "IN1" input (at 223.52 76.2 180) (uuid "b25d645c-035c-4eea-85b7-a6c34345353f") (effects (font (size 1.27 1.27)) (justify left))) (pin "IN2" input (at 223.52 78.74 180) (uuid "f2922811-e842-4482-b244-2b4add4f9921") (effects (font (size 1.27 1.27)) (justify left))) (pin "nSleep" input (at 223.52 83.82 180) (uuid "bec643b2-38b4-4852-b0fe-c59a5af5a00e") (effects (font (size 1.27 1.27)) (justify left))) (pin "OUT1" output (at 241.3 76.2 0) (uuid "6372a8ed-d06a-45b8-b629-e3cc37952cd3") (effects (font (size 1.27 1.27)) (justify right))) (pin "OUT2" output (at 241.3 78.74 0) (uuid "b0e66162-ab77-43b9-8229-71cacc4e32a0") (effects (font (size 1.27 1.27)) (justify right))) (pin "nFault" output (at 241.3 81.28 0) (uuid "cabc9a03-7716-44c6-91aa-38bebb9896ef") (effects (font (size 1.27 1.27)) (justify right))) (pin "IPROPI" output (at 241.3 83.82 0) (uuid "d8f6b5ab-1be0-45ee-a5fa-df5f1b8244e2") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "3"))))) (sheet (at 281.94 72.39) (size 12.7 11.43) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "4635d6b0-556e-45d7-93c2-81fe97eb8977") 
 
-(property "Sheetname" "Sensor_corriente" (at 281.94 71.6784 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+(property "Sheetname" "Current_Sensor" (at 281.94 71.6784 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
 
 (property "Sheetfile" "Sensor_corriente.kicad_sch" (at 273.558 85.852 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "3.3v" input (at 281.94 74.93 180) (uuid "642cf4b1-8830-4790-ae35-0bf08dafb532") (effects (font (size 1.27 1.27)) (justify left))) (pin "adc1" input (at 281.94 78.74 180) (uuid "9d25e93a-a041-4279-8ba0-acbe0b505099") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "7"))))) (sheet (at 223.52 33.02) (size 17.78 29.21) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "6cc63822-3ea3-44ca-adf1-f22062a815da") 
 
@@ -3120,7 +3120,7 @@
 
 (property "Sheetfile" "Driver.kicad_sch" (at 223.52 62.8146 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "IN1" input (at 223.52 35.56 180) (uuid "0517311c-98e8-4d8e-ba50-1e9c77247aae") (effects (font (size 1.27 1.27)) (justify left))) (pin "IN2" input (at 223.52 38.1 180) (uuid "81ad2813-a61b-44dc-8a81-be0b2138949c") (effects (font (size 1.27 1.27)) (justify left))) (pin "nSleep" input (at 223.52 43.18 180) (uuid "eb61bfc1-054f-4189-a804-67c9a12d7484") (effects (font (size 1.27 1.27)) (justify left))) (pin "OUT1" output (at 241.3 35.56 0) (uuid "449d148c-a4c7-4617-98ce-91c1990bbc07") (effects (font (size 1.27 1.27)) (justify right))) (pin "OUT2" output (at 241.3 38.1 0) (uuid "ad67e932-4401-4770-b0fb-cce07a4d020e") (effects (font (size 1.27 1.27)) (justify right))) (pin "nFault" output (at 241.3 40.64 0) (uuid "6d3a85fb-08fa-4001-94d9-35cd0c99fe2a") (effects (font (size 1.27 1.27)) (justify right))) (pin "IPROPI" output (at 241.3 43.18 0) (uuid "32fd55a5-edfb-4a2f-a5ca-396cecfd2a4e") (effects (font (size 1.27 1.27)) (justify right))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "2"))))) (sheet (at 279.4 34.29) (size 12.7 13.97) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "74b89917-8e6c-4c56-bfc0-8d20ce941355") 
 
-(property "Sheetname" "Sensor_voltaje" (at 279.4 33.5784 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
+(property "Sheetname" "Voltage_Sensor" (at 279.4 33.5784 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left bottom))) 
 
 (property "Sheetfile" "Sensor_voltaje.kicad_sch" (at 279.4 48.8446 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left top))) (pin "3.3v" input (at 279.4 38.1 180) (uuid "afda395e-8394-4e20-8486-542818388fab") (effects (font (size 1.27 1.27)) (justify left))) (pin "SCL" input (at 279.4 41.91 180) (uuid "5e8cbf3c-1797-4ff2-9e4a-026940ab445d") (effects (font (size 1.27 1.27)) (justify left))) (pin "SDA" input (at 279.4 45.72 180) (uuid "3f729953-674d-4c5e-aa15-89f39c173c98") (effects (font (size 1.27 1.27)) (justify left))) (instances (project "ORCA-BOARD" (path "/3925f241-e926-4f70-884f-69ec72b5e7de" (page "6"))))) (sheet (at 113.03 138.43) (size 12.7 12.7) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "fd872796-b3a6-4d8e-b780-a356e72e5f84") 
 

@@ -5,7 +5,7 @@
 	(uuid "26189683-8685-4f64-a9b2-cb72eb2df8a0")
 	(paper "A4")
 	(title_block
-		(title "ORCA BOARD")
+		(title "Controller Board")
 		(date "2026-08-27")
 		(rev "V.1.0.0")
 		(company "L.A.A, J.F.A, F.G")
