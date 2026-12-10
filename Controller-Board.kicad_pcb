@@ -3416,7 +3416,7 @@
 		)
 		(fp_poly
 			(pts
-				(xy -9.2 -6.025) (xy -9.7 -6.025) (xy -9.2 -6.525) (xy -9.2 -6.025)
+				(xy -9.2 -5.55) (xy -9.7 -5.55) (xy -9.2 -6.05) (xy -9.2 -5.55)
 			)
 			(stroke
 				(width 0.12)
@@ -23998,17 +23998,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(gr_rect
-		(start 12.559767 40.296279)
-		(end 97.559767 112.296279)
-		(stroke
-			(width 0.102953)
-			(type solid)
-		)
-		(fill no)
-		(layer "F.SilkS")
-		(uuid "1cd67733-3d50-4bb3-927d-3fefedc66aab")
 	)
 	(gr_line
 		(start 12 19)
