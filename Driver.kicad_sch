@@ -1668,7 +1668,7 @@
 			(uuid "efa53e15-46bb-488e-8588-a45623e162a2")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR036")
 					(unit 1)
@@ -1903,7 +1903,7 @@
 			(uuid "18175a9b-a502-445a-99c1-2e5e3d027fcf")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "U6")
 					(unit 1)
@@ -1986,7 +1986,7 @@
 			(uuid "889fbdc0-d6fa-4a8f-ba1a-359bf5ae2882")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR034")
 					(unit 1)
@@ -2069,7 +2069,7 @@
 			(uuid "b868f853-0b3c-4efe-a1e8-76cc751d87ed")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR032")
 					(unit 1)
@@ -2151,7 +2151,7 @@
 			(uuid "37a17c90-47ec-4980-b281-7e6b8f5cd3bb")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR037")
 					(unit 1)
@@ -2233,7 +2233,7 @@
 			(uuid "a3cb812b-69e1-4e21-b8ce-e7368a96fa37")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR033")
 					(unit 1)
@@ -2327,7 +2327,7 @@
 			(uuid "f4b1ae78-efcd-49e7-aa95-21b0abc56e42")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "R12")
 					(unit 1)
@@ -2408,7 +2408,7 @@
 			(uuid "e6ef0208-f19b-43a6-8a8f-58b9da479e46")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR029")
 					(unit 1)
@@ -2503,7 +2503,7 @@
 			(uuid "da62c7e1-45a8-4f2e-a268-df0a288ae609")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "C11")
 					(unit 1)
@@ -2598,7 +2598,7 @@
 			(uuid "e8b9ddb5-a1c5-4f77-9e17-60d4a63f3abc")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "C10")
 					(unit 1)
@@ -2695,7 +2695,7 @@
 			(uuid "ccd2cee8-f369-4be4-a94b-857411b0bab5")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "C12")
 					(unit 1)
@@ -2789,7 +2789,7 @@
 			(uuid "8d4845f8-8f38-4d3e-897e-307bfce6c812")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "R13")
 					(unit 1)
@@ -2871,7 +2871,7 @@
 			(uuid "5ad69462-3e77-4180-b729-dd96833402eb")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR028")
 					(unit 1)
@@ -2953,7 +2953,7 @@
 			(uuid "46ca9b2e-d3d9-48f8-9d23-f245a147edf5")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR035")
 					(unit 1)
@@ -3036,7 +3036,7 @@
 			(uuid "fc553d55-6c8a-447e-b3e9-689bd57026bf")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR031")
 					(unit 1)
@@ -3130,7 +3130,7 @@
 			(uuid "c7daf785-251a-45fe-86cf-3b22acad05fa")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "R14")
 					(unit 1)
@@ -3212,7 +3212,7 @@
 			(uuid "cdc6b771-5fc7-4281-93cd-3f35148031b0")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "#PWR030")
 					(unit 1)
@@ -3309,7 +3309,7 @@
 			(uuid "5603cefa-9e29-4f7e-8e3f-9fefb47c5838")
 		)
 		(instances
-			(project "ORCA-BOARD"
+			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
 					(reference "C10_Bulk1")
 					(unit 1)

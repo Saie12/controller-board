@@ -2,7 +2,7 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid "ae550f61-8d32-4827-b37d-1bdb82bae623")
+	(uuid "ea955cc2-253c-4bb8-9911-8afe22bf42e4")
 	(paper "A4")
 	(lib_symbols
 		(symbol "Device:C"
@@ -160,48 +160,55 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Sensor_Current:ACS725xLCTR-10AU"
+		(symbol "Sensor_Energy:INA226"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "U"
-				(at 2.54 11.43 0)
+				(at -6.35 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Value" "ACS725xLCTR-10AU"
-				(at 2.54 8.89 0)
+			(property "Value" "INA226"
+				(at 3.81 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-				(at 2.54 -8.89 0)
+			(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+				(at 20.32 -11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
-						(italic yes)
 					)
-					(justify left)
 				)
 			)
-			(property "Datasheet" "http://www.allegromicro.com/~/media/Files/Datasheets/ACS725-Datasheet.ashx?la=en"
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ina226.pdf"
+				(at 8.89 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, TSSOP-10 (Texas DGS0010A / VSSOP)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -212,7 +219,7 @@
 					)
 				)
 			)
-			(property "Description" "10A Unidirectional Hall-Effect Current Sensor, +3.3V supply, 264mV/A, SOIC-8"
+			(property "ki_keywords" "ADC I2C 16-Bit Oversampling Current Shunt"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -223,7 +230,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "hall effect current monitor sensor isolated"
+			(property "ki_fp_filters" "*TSSOP*3x3mm?P0.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -234,21 +241,10 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SOIC*3.9x4.9m*P1.27mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "ACS725xLCTR-10AU_0_1"
+			(symbol "INA226_0_1"
 				(rectangle
-					(start -7.62 7.62)
-					(end 7.62 -7.62)
+					(start 7.62 10.16)
+					(end -7.62 -10.16)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -258,11 +254,11 @@
 					)
 				)
 			)
-			(symbol "ACS725xLCTR-10AU_1_1"
-				(pin passive line
-					(at -10.16 5.08 0)
+			(symbol "INA226_1_1"
+				(pin input line
+					(at 10.16 7.62 180)
 					(length 2.54)
-					(name "IP+"
+					(name "A1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -277,11 +273,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -10.16 5.08 0)
+				(pin input line
+					(at 10.16 5.08 180)
 					(length 2.54)
-					(hide yes)
-					(name "IP+"
+					(name "A0"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -296,10 +291,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -10.16 -5.08 0)
+				(pin open_collector line
+					(at 10.16 -7.62 180)
 					(length 2.54)
-					(name "IP-"
+					(name "~{Alert}"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -314,11 +309,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at -10.16 -5.08 0)
+				(pin bidirectional line
+					(at 10.16 0 180)
 					(length 2.54)
-					(hide yes)
-					(name "IP-"
+					(name "SDA"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -333,10 +327,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -10.16 90)
+				(pin input line
+					(at 10.16 -2.54 180)
 					(length 2.54)
-					(name "GND"
+					(name "SCL"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -351,10 +345,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 10.16 -2.54 180)
+				(pin power_in line
+					(at 0 12.7 270)
 					(length 2.54)
-					(name "FILTER"
+					(name "VS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -369,10 +363,10 @@
 						)
 					)
 				)
-				(pin output line
-					(at 10.16 0 180)
+				(pin power_in line
+					(at 0 -12.7 90)
 					(length 2.54)
-					(name "VIOUT"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -387,10 +381,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 10.16 270)
+				(pin input line
+					(at -10.16 7.62 0)
 					(length 2.54)
-					(name "VCC"
+					(name "Vbus"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -398,6 +392,42 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "Vin-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "Vin+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -523,7 +553,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:VS"
+		(symbol "power:VBUS"
 			(power global)
 			(pin_numbers
 				(hide yes)
@@ -548,7 +578,7 @@
 					)
 				)
 			)
-			(property "Value" "VS"
+			(property "Value" "VBUS"
 				(at 0 3.556 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -580,7 +610,7 @@
 					)
 				)
 			)
-			(property "Description" "Power symbol creates a global label with name \"VS\""
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -602,7 +632,31 @@
 					)
 				)
 			)
-			(symbol "VS_0_1"
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 				(polyline
 					(pts
 						(xy 0 0) (xy 0 2.54)
@@ -615,20 +669,8 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0.762 1.27) (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 			)
-			(symbol "VS_1_1"
+			(symbol "VBUS_1_1"
 				(pin power_in line
 					(at 0 0 90)
 					(length 0)
@@ -651,164 +693,150 @@
 			(embedded_fonts no)
 		)
 	)
+	(junction
+		(at 123.19 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "491d5515-750a-42d4-b6de-11bbe1658a28")
+	)
+	(junction
+		(at 119.38 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8098e5b7-2cd2-4a4e-bbbf-a29774aa82cb")
+	)
+	(junction
+		(at 148.59 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac6ce9fc-1d1b-4979-a7f5-68878e5d7db0")
+	)
+	(junction
+		(at 128.27 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9c36849-fb11-4623-a7be-df5bcaacd08a")
+	)
+	(no_connect
+		(at 148.59 106.68)
+		(uuid "bd0b86fb-057c-4c7d-9ab8-29a3a1c97a18")
+	)
 	(wire
 		(pts
-			(xy 139.7 63.5) (xy 139.7 72.39)
+			(xy 138.43 78.74) (xy 138.43 86.36)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ba3c6d2-4ff5-42e1-a7e7-0ca73d239c7a")
+		(uuid "11f27e8f-3884-4938-9646-284feb27959b")
 	)
 	(wire
 		(pts
-			(xy 149.86 85.09) (xy 153.67 85.09)
+			(xy 119.38 91.44) (xy 123.19 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "aae6ea25-8221-4ec9-b8f2-4e2bdc534be3")
+		(uuid "25a48494-38d5-4d1c-978e-97685d5144d2")
 	)
-	(hierarchical_label "3.3v"
-		(shape input)
-		(at 139.7 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
+	(wire
+		(pts
+			(xy 128.27 102.87) (xy 119.38 102.87)
 		)
-		(uuid "0cbf11d3-a909-48a4-9bba-adb0a23f4b9a")
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c3d6450-ed51-4ba7-beaa-29be0190a2bb")
 	)
-	(hierarchical_label "adc1"
+	(wire
+		(pts
+			(xy 128.27 102.87) (xy 128.27 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4252184a-4cff-4d34-b290-ee93f2cc00c6")
+	)
+	(wire
+		(pts
+			(xy 128.27 101.6) (xy 128.27 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74ab9317-ca61-43c4-af3d-170af41803fc")
+	)
+	(wire
+		(pts
+			(xy 119.38 102.87) (xy 119.38 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "947712f8-e2d5-4088-8528-378ea670f549")
+	)
+	(wire
+		(pts
+			(xy 123.19 91.44) (xy 128.27 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a42088ca-7c10-4374-9af5-ab0bfb3bb629")
+	)
+	(wire
+		(pts
+			(xy 148.59 91.44) (xy 148.59 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcf20f5c-3835-48b8-baef-7bee1026125f")
+	)
+	(hierarchical_label "SDA"
 		(shape input)
-		(at 149.86 82.55 0)
+		(at 148.59 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left)
 		)
-		(uuid "23368959-f3e7-4a30-83ac-77dfa8b9e23a")
+		(uuid "9835c850-c9d8-4d0c-8182-18b6d24520ec")
 	)
-	(symbol
-		(lib_id "Sensor_Current:ACS725xLCTR-10AU")
-		(at 139.7 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "24675a37-92a3-4fd3-83fd-d2c5a22bc3a8")
-		(property "Reference" "U12"
-			(at 141.8433 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+	(hierarchical_label "3.3v"
+		(shape input)
+		(at 138.43 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "ACS725xLCTR-10AU"
-			(at 141.8433 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
+		(uuid "a32fb36d-132c-4a77-b1b5-9e309abf98dd")
+	)
+	(hierarchical_label "SCL"
+		(shape input)
+		(at 148.59 101.6 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 142.24 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "http://www.allegromicro.com/~/media/Files/Datasheets/ACS725-Datasheet.ashx?la=en"
-			(at 139.7 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "10A Unidirectional Hall-Effect Current Sensor, +3.3V supply, 264mV/A, SOIC-8"
-			(at 139.7 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C459333"
-			(at 139.7 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7fc6f212-7ef9-4815-ba13-f5cff38924f6")
-		)
-		(pin "4"
-			(uuid "3eb80ba6-6baf-4fa5-a623-2d83b8c193f2")
-		)
-		(pin "7"
-			(uuid "54e15763-81c5-44dd-82a8-7da09f6caacf")
-		)
-		(pin "5"
-			(uuid "35f4bfe8-0694-482e-9d44-cf1d49744608")
-		)
-		(pin "1"
-			(uuid "625bab4c-917c-4ec0-9361-58af66c11b77")
-		)
-		(pin "3"
-			(uuid "11aa2545-3c20-47c4-979d-82554b516c03")
-		)
-		(pin "6"
-			(uuid "af289647-38cd-4db7-b748-e67747dd5efc")
-		)
-		(pin "8"
-			(uuid "daeb23c5-4c7a-4069-ad24-e691f67bc0da")
-		)
-		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "U12")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "ed68aefe-f5f2-46a0-ab86-cb9f570a4d58")
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 143.51 63.5 90)
+		(at 123.19 95.25 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -817,29 +845,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5670eef7-664d-4f62-9d19-e6f7941e35a1")
-		(property "Reference" "C16"
-			(at 143.51 55.88 90)
+		(uuid "1744bb9c-cf6a-4692-a081-95857dc3b53c")
+		(property "Reference" "C15"
+			(at 127 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 143.51 58.42 90)
+			(at 127 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 147.32 62.5348 0)
+			(at 122.2248 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -850,7 +880,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 63.5 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -861,7 +891,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 143.51 63.5 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -872,7 +902,7 @@
 			)
 		)
 		(property "LCSC" "C1591"
-			(at 143.51 63.5 0)
+			(at 123.19 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -881,17 +911,17 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "966399e2-45f8-4b6b-9f89-1101e899229f")
 		)
 		(pin "2"
-			(uuid "4bebb72e-2f13-43ea-8153-0c165d0fe3f1")
-		)
-		(pin "1"
-			(uuid "022fe75d-580f-49ce-bd60-71261a0e01e3")
+			(uuid "9e19c032-bbf4-444a-bba7-4f9fa76f01a5")
 		)
 		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "C16")
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -899,7 +929,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 147.32 63.5 0)
+		(at 148.59 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -907,10 +937,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "84f678e7-d8b9-4f1e-bb61-61b6a966be28")
-		(property "Reference" "#PWR072"
-			(at 147.32 69.85 0)
+		(uuid "30d04965-6e1c-4760-a16e-69c918b1799f")
+		(property "Reference" "#PWR063"
+			(at 148.59 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -921,7 +950,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 68.58 0)
+			(at 151.892 95.504 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -931,7 +960,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 147.32 63.5 0)
+			(at 148.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -942,7 +971,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 63.5 0)
+			(at 148.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -953,7 +982,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 147.32 63.5 0)
+			(at 148.59 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -964,247 +993,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c40c7bf-2474-4fee-a020-e46f4e755f6e")
+			(uuid "78d2850f-37b2-46a2-ace6-c85e2c4bba80")
 		)
 		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "#PWR072")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VS")
-		(at 129.54 87.63 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "91e5e50a-580a-4961-b8d0-7f586fee4604")
-		(property "Reference" "#PWR082"
-			(at 133.35 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VMout"
-			(at 125.73 87.6299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 129.54 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 129.54 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VS\""
-			(at 129.54 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1d94521c-6d93-49c8-90d0-66b9dba84d75")
-		)
-		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "#PWR082")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 139.7 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9a14f502-818f-4393-ad2e-42b9f77da87c")
-		(property "Reference" "#PWR079"
-			(at 139.7 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.7 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b11464d-a59d-43dc-bd7f-c9172baff428")
-		)
-		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "#PWR079")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 153.67 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ae2b9c8e-5ca5-42d1-ac28-c2e2e27471ee")
-		(property "Reference" "#PWR080"
-			(at 153.67 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 153.67 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 153.67 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 153.67 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 153.67 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4f283946-0897-4513-bc00-841246e21ffe")
-		)
-		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "#PWR080")
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -1212,7 +1006,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 153.67 88.9 0)
+		(at 142.24 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1221,31 +1015,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b1841f6a-9ed5-4f0a-be99-407763fa6eda")
-		(property "Reference" "C17"
-			(at 157.48 87.6299 0)
+		(uuid "47e89928-6db7-4de5-b451-5d0f85e8dea5")
+		(property "Reference" "C14"
+			(at 142.24 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "1nF"
-			(at 157.48 90.1699 0)
+		(property "Value" "0.1uF"
+			(at 142.24 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 154.6352 92.71 0)
+			(at 146.05 77.7748 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1256,7 +1048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 88.9 0)
+			(at 142.24 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1267,7 +1059,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 153.67 88.9 0)
+			(at 142.24 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1277,8 +1069,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C1636"
-			(at 153.67 88.9 0)
+		(property "LCSC" "C1591"
+			(at 142.24 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1289,23 +1081,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "de840a56-a5c8-4d32-90be-76ac4b940271")
+			(uuid "c9f70cd0-2995-42b0-9aa9-5b34e7e9914a")
 		)
 		(pin "2"
-			(uuid "0856bbf8-9935-427f-ad88-7507f7a4ab2e")
+			(uuid "e24ef623-61e2-4ef4-9af9-f3d47dae0f6a")
 		)
 		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "C17")
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "C14")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:VS")
-		(at 129.54 77.47 90)
+		(lib_id "power:GND")
+		(at 146.05 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1313,10 +1105,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ddbeff85-56c6-4567-b79a-4773372b6185")
-		(property "Reference" "#PWR081"
-			(at 133.35 77.47 0)
+		(uuid "51b23306-81e1-402f-b80d-952f9c4151eb")
+		(property "Reference" "#PWR064"
+			(at 146.05 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1326,19 +1117,18 @@
 				)
 			)
 		)
-		(property "Value" "VM"
-			(at 125.73 77.4699 90)
+		(property "Value" "GND"
+			(at 149.352 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 77.47 0)
+			(at 146.05 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1349,7 +1139,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 77.47 0)
+			(at 146.05 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1359,8 +1149,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"VS\""
-			(at 129.54 77.47 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 146.05 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1371,12 +1161,363 @@
 			)
 		)
 		(pin "1"
-			(uuid "aca256db-3833-46cf-86a5-dbe6bd40e5ac")
+			(uuid "c716b14c-a9cb-4498-8f13-ce415f4585bb")
 		)
 		(instances
-			(project "ORCA-BOARD"
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/4635d6b0-556e-45d7-93c2-81fe97eb8977"
-					(reference "#PWR081")
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 138.43 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9371adc9-f332-4578-a679-cba8f7368911")
+		(property "Reference" "#PWR010"
+			(at 138.43 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 138.43 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 138.43 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cf459ca-6b34-4cdc-8876-465a5e9acbcb")
+		)
+		(instances
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 119.38 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a3b9c250-4c83-41e3-be1b-3aa20606f71e")
+		(property "Reference" "#PWR083"
+			(at 123.19 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 115.57 91.4399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 119.38 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 119.38 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ef60c5a-6b9a-4152-8fa9-bfdee334041b")
+		)
+		(instances
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "#PWR083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 123.19 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d7dffa0d-c953-4ae7-8f4f-32bd7884cc02")
+		(property "Reference" "#PWR071"
+			(at 123.19 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 126.492 100.584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7eb7d7ce-4683-4cbf-9098-88e03ff30831")
+		)
+		(instances
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Sensor_Energy:INA226")
+		(at 138.43 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ffae8009-10ab-4db5-afd6-c0709cddb240")
+		(property "Reference" "U11"
+			(at 140.5733 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "INA226"
+			(at 140.5733 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+			(at 158.75 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ina226.pdf"
+			(at 147.32 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-36V) with I2C Compatible Interface, TSSOP-10 (Texas DGS0010A / VSSOP)"
+			(at 138.43 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2653835"
+			(at 147.32 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "9"
+			(uuid "375e4a95-375b-4b99-874b-5bfb65a189e3")
+		)
+		(pin "3"
+			(uuid "88a8e9fc-3539-4c35-8a58-61adfe804f94")
+		)
+		(pin "1"
+			(uuid "5e20ada5-91bf-43a1-a994-ece8ff99a777")
+		)
+		(pin "8"
+			(uuid "75a8309c-db91-4b45-978c-f05bb0de0fd8")
+		)
+		(pin "7"
+			(uuid "de1bd4bb-8af9-4af7-b5e1-c4d423df3258")
+		)
+		(pin "5"
+			(uuid "6b5bd999-72f7-42fe-b86f-c2b2f71b774f")
+		)
+		(pin "6"
+			(uuid "7e0c213e-8af7-4103-b347-7e670bf5976f")
+		)
+		(pin "2"
+			(uuid "082e64e8-9420-4f70-80bc-1b1f3e6bc31c")
+		)
+		(pin "10"
+			(uuid "ea7bb860-c041-41d0-866e-d9b822c8135c")
+		)
+		(pin "4"
+			(uuid "c14dab19-bfae-40a9-9d4d-67bfa27a1a4a")
+		)
+		(instances
+			(project "Controller-Board"
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
+					(reference "U11")
 					(unit 1)
 				)
 			)
