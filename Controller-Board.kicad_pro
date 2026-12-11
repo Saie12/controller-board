@@ -76,24 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "hole_clearance|19730000|62450000|d41ac455-7526-4186-affb-06a4520e16fb|c9652dc6-3ad4-4b18-82e1-77ab7eadbcf3",
-          "USB-C"
-        ],
-        [
-          "hole_clearance|19730000|62450000|f5a633a3-5631-4743-8618-45f75c205b89|c9652dc6-3ad4-4b18-82e1-77ab7eadbcf3",
-          "USB-C"
-        ],
-        [
-          "hole_clearance|19730000|68550000|03fbae27-9fd6-457a-a8a6-2bb6c46b2d76|25abd0de-ea7e-4342-ab51-16ba1a42d65b",
-          "USB-C"
-        ],
-        [
-          "hole_clearance|19730000|68550000|7a30036d-a7a5-4e24-a77f-d78e5bd2e9c6|25abd0de-ea7e-4342-ab51-16ba1a42d65b",
-          "USB-C"
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -167,7 +150,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.18,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
@@ -589,7 +572,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -608,7 +591,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 1.5,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
@@ -627,7 +610,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.7,
         "tuning_profile": "",
         "via_diameter": 0.7,
         "via_drill": 0.35,
@@ -636,9 +619,9 @@
       {
         "bus_width": 12,
         "clearance": 0.2,
-        "diff_pair_gap": 0.25,
+        "diff_pair_gap": 0.18,
         "diff_pair_via_gap": 0.25,
-        "diff_pair_width": 0.2,
+        "diff_pair_width": 0.25,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
@@ -646,7 +629,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -665,7 +648,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.35,
+        "track_width": 1.5,
         "tuning_profile": "",
         "via_diameter": 0.8,
         "via_drill": 0.4,
@@ -676,101 +659,7 @@
       "version": 5
     },
     "net_colors": {},
-    "netclass_assignments": {
-      "+3V3": [
-        "Power_LV"
-      ],
-      "/2s-6s_to_5v/ph": [
-        "Vm"
-      ],
-      "/5V": [
-        "Power_LV"
-      ],
-      "/5VUSB": [
-        "Power_LV"
-      ],
-      "/5V_SERVOS": [
-        "Power_LV"
-      ],
-      "/CAN_RX": [
-        "I2C_CAN"
-      ],
-      "/CAN_TX": [
-        "I2C_CAN"
-      ],
-      "/Driver/OUT1": [
-        "Motor_Out"
-      ],
-      "/Driver/OUT2": [
-        "Motor_Out"
-      ],
-      "/Driver1/OUT1": [
-        "Motor_Out"
-      ],
-      "/Driver1/OUT2": [
-        "Motor_Out"
-      ],
-      "/EXT_I2C_SCL": [
-        "I2C_CAN"
-      ],
-      "/EXT_I2C_SDA": [
-        "I2C_CAN"
-      ],
-      "/I2C_SCL_CH0": [
-        "I2C_CAN"
-      ],
-      "/I2C_SCL_CH1": [
-        "I2C_CAN"
-      ],
-      "/I2C_SCL_CH2": [
-        "I2C_CAN"
-      ],
-      "/I2C_SCL_CH3": [
-        "I2C_CAN"
-      ],
-      "/I2C_SDA_CH0": [
-        "I2C_CAN"
-      ],
-      "/I2C_SDA_CH1": [
-        "I2C_CAN"
-      ],
-      "/I2C_SDA_CH2": [
-        "I2C_CAN"
-      ],
-      "/I2C_SDA_CH3": [
-        "I2C_CAN"
-      ],
-      "/OB_I2C_SCL": [
-        "I2C_CAN"
-      ],
-      "/OB_I2C_SDA": [
-        "I2C_CAN"
-      ],
-      "/USB_N": [
-        "USB_DIFF"
-      ],
-      "/USB_P": [
-        "USB_DIFF"
-      ],
-      "GND": [
-        "GND_PLANE"
-      ],
-      "Net-(J2-Pin_1)": [
-        "I2C_CAN"
-      ],
-      "Net-(J2-Pin_2)": [
-        "I2C_CAN"
-      ],
-      "VBUS": [
-        "Vm"
-      ],
-      "VM": [
-        "Vm"
-      ],
-      "VMout": [
-        "Vm"
-      ]
-    },
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "Vm",
@@ -917,7 +806,7 @@
         },
         {
           "group_by": false,
-          "label": "Descripci\u00f3n",
+          "label": "Descripción",
           "name": "Description",
           "show": false
         },
@@ -1002,11 +891,11 @@
     ],
     [
       "74b89917-8e6c-4c56-bfc0-8d20ce941355",
-      "Sensor_voltaje"
+      "Voltage_Sensor"
     ],
     [
       "4635d6b0-556e-45d7-93c2-81fe97eb8977",
-      "Sensor_corriente"
+      "Current_Sensor"
     ]
   ],
   "text_variables": {},

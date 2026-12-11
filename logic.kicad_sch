@@ -819,7 +819,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ORCAVO_Symbols:TPS54331D"
+		(symbol "Controller_Board_Symbols:TPS54331D"
 			(pin_names
 				(offset 1.016)
 			)
@@ -3041,7 +3041,7 @@
 		)
 	)
 	(symbol
-		(lib_id "ORCAVO_Symbols:TPS54331D")
+		(lib_id "Controller_Board_Symbols:TPS54331D")
 		(at 139.7 104.14 0)
 		(unit 1)
 		(body_style 1)

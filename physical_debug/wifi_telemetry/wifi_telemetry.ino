@@ -1,11 +1,11 @@
-// ORCA-BOARD Control Rev A — telemetría por Wi-Fi para pruebas de potencia
-// Publica el estado de la placa en http://<ip>/status.json (y una página en http://<ip>/).
-// Muestrea Vbus (INA226), Isens (ACS725) y temperatura del chip a 10 Hz, guarda mínimos/máximos,
-// y cuenta arranques y brownouts en NVS para detectar reinicios durante las pruebas.
+// Controller-Board Control Rev A — Wi-Fi telemetry for power testing
+// Publishes board status at http://<ip>/status.json (and a web page at http://<ip>/).
+// Samples Vbus (INA226), Isens (ACS725), and chip temperature at 10 Hz, tracks min/max,
+// and counts boots and brownouts in NVS to detect resets during testing.
 //
-// Wi-Fi: por defecto crea su propia red (AP) "ORCA-Board" / "orca1234", IP 192.168.4.1.
-// Para unirse a una red existente, compilar con -DORCA_WIFI_SSID="..." -DORCA_WIFI_PASS="...";
-// si no conecta en 15 s, vuelve al modo AP.
+// Wi-Fi: by default creates its own AP "Controller-Board" / "ctrl1234", IP 192.168.4.1.
+// To join an existing network, build with -DCTRL_WIFI_SSID="..." -DCTRL_WIFI_PASS="...";
+// if it fails to connect within 15 s, it falls back to AP mode.
 
 #include <Arduino.h>
 #include <ESPmDNS.h>
@@ -15,16 +15,16 @@
 #include <Wire.h>
 #include <esp_system.h>
 
-#ifndef ORCA_WIFI_SSID
-#define ORCA_WIFI_SSID ""
+#ifndef CTRL_WIFI_SSID
+#define CTRL_WIFI_SSID ""
 #endif
-#ifndef ORCA_WIFI_PASS
-#define ORCA_WIFI_PASS ""
+#ifndef CTRL_WIFI_PASS
+#define CTRL_WIFI_PASS ""
 #endif
 
-constexpr char AP_SSID[] = "ORCA-Board";
-constexpr char AP_PASS[] = "orca1234";
-constexpr char HOSTNAME[] = "orca-board";
+constexpr char AP_SSID[] = "Controller-Board";
+constexpr char AP_PASS[] = "ctrl1234";
+constexpr char HOSTNAME[] = "controller-board";
 
 constexpr int OB_SDA = 18, OB_SCL = 17, ISENS_PIN = 9;
 constexpr uint8_t ADDR_INA226 = 0x40, ADDR_PCA9685_ALT = 0x41;
@@ -72,7 +72,7 @@ bool present(uint8_t addr) {
   return Wire.endTransmission() == 0;
 }
 
-// Solo lectura: mientras INA226 y PCA9685 compartan 0x40, una escritura llegaría a los dos
+// Read-only: while INA226 and PCA9685 share 0x40, a write would reach both devices
 bool inaRead(uint8_t reg, uint16_t &value) {
   Wire.beginTransmission(ADDR_INA226);
   Wire.write(reg);
@@ -87,9 +87,9 @@ void sample() {
   if (isensA > isensMaxA) isensMaxA = isensA;
 
   uint16_t id = 0, raw = 0;
-  inaOk = inaRead(0xFE, id) && id == 0x5449;  // ID ≠ 0x5449 = colisión con el PCA9685 o sin INA226
+  inaOk = inaRead(0xFE, id) && id == 0x5449;  // ID != 0x5449 = collision with PCA9685 or missing INA226
   if (inaOk && inaRead(0x02, raw)) {
-    vbus = raw * 0.00125f;  // registro de bus voltage, 1.25 mV/LSB
+    vbus = raw * 0.00125f;  // bus voltage register, 1.25 mV/LSB
     vbusMin = isnan(vbusMin) ? vbus : min(vbusMin, vbus);
     vbusMax = isnan(vbusMax) ? vbus : max(vbusMax, vbus);
   } else {
@@ -119,21 +119,21 @@ String statusJson() {
 }
 
 const char PAGE[] PROGMEM = R"html(<!doctype html><html><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>ORCA telemetría</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Controller-Board telemetry</title>
 <style>body{font-family:monospace;margin:16px;background:#111;color:#eee}td{padding:2px 12px}
-.bad{color:#f66}.ok{color:#6f6}</style></head><body><h3>ORCA-BOARD — telemetría</h3>
-<div id="st">esperando…</div><table id="t"></table><script>
+.bad{color:#f66}.ok{color:#6f6}</style></head><body><h3>Controller-Board — telemetry</h3>
+<div id="st">waiting...</div><table id="t"></table><script>
 async function tick(){try{const r=await fetch('/status.json',{cache:'no-store'});const j=await r.json();
-document.getElementById('st').innerHTML='<span class="ok">EN LÍNEA</span>';
+document.getElementById('st').innerHTML='<span class="ok">ONLINE</span>';
 document.getElementById('t').innerHTML=Object.entries(j).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('');}
-catch(e){document.getElementById('st').innerHTML='<span class="bad">SIN RESPUESTA</span>';}}
+catch(e){document.getElementById('st').innerHTML='<span class="bad">NO RESPONSE</span>';}}
 setInterval(tick,1000);tick();</script></body></html>)html";
 
 void startWifi() {
   WiFi.setHostname(HOSTNAME);
-  if (strlen(ORCA_WIFI_SSID) > 0) {
+  if (strlen(CTRL_WIFI_SSID) > 0) {
     WiFi.mode(WIFI_STA);
-    WiFi.begin(ORCA_WIFI_SSID, ORCA_WIFI_PASS);
+    WiFi.begin(CTRL_WIFI_SSID, CTRL_WIFI_PASS);
     uint32_t t0 = millis();
     while (WiFi.status() != WL_CONNECTED && millis() - t0 < 15000) delay(100);
     if (WiFi.status() == WL_CONNECTED) {
@@ -154,7 +154,7 @@ void setup() {
   Serial.begin(115200);
   resetReason = esp_reset_reason();
 
-  prefs.begin("orca", false);
+  prefs.begin("ctrl_board", false);
   bootCount = prefs.getUInt("boots", 0) + 1;
   prefs.putUInt("boots", bootCount);
   brownoutCount = prefs.getUInt("brownouts", 0);
@@ -163,7 +163,7 @@ void setup() {
   Wire.begin(OB_SDA, OB_SCL, 100000);
   analogSetPinAttenuation(ISENS_PIN, ADC_11db);
 
-  // Cero del ACS725 al arrancar (motores quietos). Fuera de 250-450 mV se usa el nominal.
+  // ACS725 zero calibration at boot (motors idle). Outside 250-450 mV uses nominal.
   float zero = readIsensMv(256);
   if (zero > 250 && zero < 450) {
     isensZeroMv = zero;
