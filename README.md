@@ -51,8 +51,3 @@ A custom 4-layer KiCad 10 robotics and actuator controller board built around an
 | `Datasheets/` | Reference component datasheets |
 | `manufacturing/` | Gerber files, BOM (`Controller-Board-BOM.csv`), and pick-and-place (`Controller-Board-pos.csv`) |
 | `docs/images/` | High-resolution 3D PCB renders used in documentation |
-
-## Version Control & Local State
-
-- Local tool caches and KiCad user session files (`.copperpilot/`, `.history/`, `*.kicad_prl`, backups) are excluded via `.gitignore`.
-- Fabrication outputs in `manufacturing/` are tracked alongside the KiCad source files.
