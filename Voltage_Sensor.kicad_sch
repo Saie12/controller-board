@@ -846,7 +846,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1744bb9c-cf6a-4692-a081-95857dc3b53c")
-		(property "Reference" "C15"
+		(property "Reference" "C17"
 			(at 127 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -914,20 +914,24 @@
 		)
 		(property "MPN" "CL10B104KB8NNNC"
 			(at 123.19 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 123.19 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -939,7 +943,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "C15")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -956,7 +960,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "30d04965-6e1c-4760-a16e-69c918b1799f")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR0102"
 			(at 148.59 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -1016,7 +1020,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "#PWR063")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -1034,7 +1038,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47e89928-6db7-4de5-b451-5d0f85e8dea5")
-		(property "Reference" "C14"
+		(property "Reference" "C18"
 			(at 142.24 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1100,20 +1104,24 @@
 		)
 		(property "MPN" "CL10B104KB8NNNC"
 			(at 142.24 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 142.24 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -1125,7 +1133,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "C14")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -1142,7 +1150,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51b23306-81e1-402f-b80d-952f9c4151eb")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR0101"
 			(at 146.05 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1202,7 +1210,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "#PWR064")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -1220,7 +1228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9371adc9-f332-4578-a679-cba8f7368911")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR0100"
 			(at 138.43 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -1280,7 +1288,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "#PWR010")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -1298,7 +1306,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a3b9c250-4c83-41e3-be1b-3aa20606f71e")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR098"
 			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1359,7 +1367,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "#PWR083")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -1376,7 +1384,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7dffa0d-c953-4ae7-8f4f-32bd7884cc02")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR099"
 			(at 123.19 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -1436,7 +1444,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/74b89917-8e6c-4c56-bfc0-8d20ce941355"
-					(reference "#PWR071")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -1522,20 +1530,24 @@
 		)
 		(property "MPN" "INA226AQDGSRQ1"
 			(at 138.43 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "TI"
 			(at 138.43 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "9"

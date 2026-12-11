@@ -1158,7 +1158,7 @@
 	)
 	(text "Motor Driver"
 		(exclude_from_sim no)
-		(at 58.166 23.114 0)
+		(at 105.156 38.354 0)
 		(effects
 			(font
 				(size 12.7 12.7)
@@ -1177,6 +1177,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2890feb8-a090-4407-80a3-c64b28ed9e06")
+	)
+	(junction
+		(at 158.75 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "502cd10a-7a3c-4f9f-b476-6f03a09bee7c")
 	)
 	(junction
 		(at 201.93 85.09)
@@ -1304,6 +1310,16 @@
 	)
 	(wire
 		(pts
+			(xy 158.75 80.01) (xy 162.56 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "735aa89b-d175-4186-90ce-8fd9b0b1604b")
+	)
+	(wire
+		(pts
 			(xy 113.03 82.55) (xy 116.84 82.55)
 		)
 		(stroke
@@ -1371,6 +1387,16 @@
 			(type default)
 		)
 		(uuid "9c163628-2130-450a-aa3a-e9504eebd3bd")
+	)
+	(wire
+		(pts
+			(xy 158.75 82.55) (xy 158.75 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fcca666-3458-4047-83c6-291aaddef8a2")
 	)
 	(wire
 		(pts
@@ -1598,6 +1624,17 @@
 		)
 		(uuid "bff7f4ab-5008-4b03-8aba-52871d83f2c3")
 	)
+	(hierarchical_label "IPROPI"
+		(shape output)
+		(at 162.56 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e43e338d-5503-4620-95d0-9f0d3b7a1c7e")
+	)
 	(symbol
 		(lib_id "power:VS")
 		(at 201.93 71.12 0)
@@ -1610,7 +1647,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07fad2f5-4275-41f9-b2bf-ad6de7bc8f89")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR068"
 			(at 201.93 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1670,11 +1707,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR036")
+					(reference "#PWR078")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR021")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -1692,7 +1729,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2bb3ac65-2216-4703-9ed7-1e1e702dec38")
-		(property "Reference" "U5"
+		(property "Reference" "U7"
 			(at 134.62 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1856,20 +1893,24 @@
 		)
 		(property "MPN" "DRV8874PWPR"
 			(at 134.62 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "TI"
 			(at 134.62 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "7"
@@ -1923,11 +1964,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "U6")
+					(reference "U8")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "U5")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -1945,7 +1986,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "397f8891-ec13-4120-8fc0-5d38ba199be2")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR066"
 			(at 170.18 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -2006,11 +2047,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR034")
+					(reference "#PWR076")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR020")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -2028,7 +2069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "418d7321-0ba8-4665-8d65-05b45e7ce951")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR063"
 			(at 106.68 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2089,11 +2130,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR032")
+					(reference "#PWR073")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR025")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -2111,7 +2152,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "486c38ce-071e-49df-ad49-a83afa685404")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR069"
 			(at 201.93 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -2171,11 +2212,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR037")
+					(reference "#PWR079")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR026")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -2193,7 +2234,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d7f4b17-b324-4611-af53-9c9fa4c91aec")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR065"
 			(at 154.94 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -2253,11 +2294,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR033")
+					(reference "#PWR075")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR019")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -2274,7 +2315,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56be5664-3ba4-4ca2-beaf-fd3f29d98c79")
-		(property "Reference" "R10"
+		(property "Reference" "R20"
 			(at 84.074 96.52 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2340,20 +2381,24 @@
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 86.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 86.36 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2365,11 +2410,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "R12")
+					(reference "R23")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "R10")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -2386,7 +2431,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "69f53c22-afd9-46da-808f-792f0d2103bb")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR064"
 			(at 116.84 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2446,11 +2491,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR029")
+					(reference "#PWR074")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR023")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -2468,7 +2513,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8502c3ad-7c0b-461e-ae69-295b81425dfe")
-		(property "Reference" "C7"
+		(property "Reference" "C12"
 			(at 161.29 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2534,20 +2579,24 @@
 		)
 		(property "MPN" "0603B224K250NT"
 			(at 161.29 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "FH"
 			(at 161.29 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2559,11 +2608,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "C11")
+					(reference "C15")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "C7")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -2581,7 +2630,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8c6d893a-ccff-4a41-aaf5-48b25d24f5df")
-		(property "Reference" "C8"
+		(property "Reference" "C11"
 			(at 154.94 55.88 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2647,20 +2696,24 @@
 		)
 		(property "MPN" "CL10B223KB8NNNC"
 			(at 154.94 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 154.94 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2672,11 +2725,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "C10")
+					(reference "C14")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "C8")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -2694,7 +2747,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bf74a781-e11e-4e9e-bd4f-8b62574df3eb")
-		(property "Reference" "C9"
+		(property "Reference" "C13"
 			(at 196.85 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2762,20 +2815,24 @@
 		)
 		(property "MPN" "CL10B104KB8NNNC"
 			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 193.04 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2787,11 +2844,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "C12")
+					(reference "C16")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "C9")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -2808,7 +2865,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c70285c3-44d7-45b8-a968-13a074fb3618")
-		(property "Reference" "R11"
+		(property "Reference" "R21"
 			(at 99.314 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2874,20 +2931,24 @@
 		)
 		(property "MPN" "0603WAF1002T5E"
 			(at 101.6 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 101.6 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2899,11 +2960,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "R13")
+					(reference "R24")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "R11")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -2921,7 +2982,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d4b566dd-79a0-43f4-8525-c3af3f793ae3")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR060"
 			(at 86.36 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -2981,11 +3042,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR028")
+					(reference "#PWR070")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR024")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -3003,7 +3064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d63a83c9-cb22-46eb-a599-4b7e58eb203b")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR067"
 			(at 182.88 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3063,11 +3124,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR035")
+					(reference "#PWR077")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR022")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -3085,7 +3146,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea7f1201-8c1f-4e22-a978-7c9712bdc91b")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR062"
 			(at 106.68 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -3146,11 +3207,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR031")
+					(reference "#PWR072")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR018")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -3167,7 +3228,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "edcbe406-fb70-4ab4-a506-e5ffe4ab5016")
-		(property "Reference" "R9"
+		(property "Reference" "R22"
 			(at 171.45 80.264 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3233,20 +3294,24 @@
 		)
 		(property "MPN" "0603WAF2401T5E"
 			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3258,11 +3323,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "R14")
+					(reference "R25")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "R9")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -3280,7 +3345,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1cccb22-12c7-44bb-a609-6e7efac33d3a")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR061"
 			(at 101.6 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -3340,11 +3405,11 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "#PWR030")
+					(reference "#PWR071")
 					(unit 1)
 				)
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
-					(reference "#PWR027")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -3362,7 +3427,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb460928-8077-4bb2-99c9-fb92f05a0194")
-		(property "Reference" "C10_Bulk2"
+		(property "Reference" "C10_Bulk1"
 			(at 213.36 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3430,20 +3495,24 @@
 		)
 		(property "MPN" "63SEV100M10X10.5"
 			(at 209.55 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Rubycon"
 			(at 209.55 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3455,53 +3524,14 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/46317d74-6bcf-42e9-bf6a-dc4975661f21"
-					(reference "C10_Bulk1")
-					(unit 1)
-				)
-				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
 					(reference "C10_Bulk2")
 					(unit 1)
 				)
+				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/6cc63822-3ea3-44ca-adf1-f22062a815da"
+					(reference "C10_Bulk1")
+					(unit 1)
+				)
 			)
 		)
-	)
-
-	(junction
-		(at 158.75 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "502cd10a-7a3c-4f9f-b476-6f03a09bee7c")
-	)
-	(wire
-		(pts
-			(xy 158.75 82.55) (xy 158.75 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fcca666-3458-4047-83c6-291aaddef8a2")
-	)
-	(wire
-		(pts
-			(xy 158.75 80.01) (xy 162.56 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "735aa89b-d175-4186-90ce-8fd9b0b1604b")
-	)
-	(hierarchical_label "IPROPI"
-		(shape output)
-		(at 162.56 80.01 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e43e338d-5503-4620-95d0-9f0d3b7a1c7e")
 	)
 )

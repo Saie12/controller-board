@@ -14,6 +14,327 @@
 		(comment 3 "Luis Ángel Aristizabal")
 	)
 	(lib_symbols
+		(symbol "Controller_Board_Symbols:TPS54331D"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -12.7 13.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "TPS54331D"
+				(at -12.7 -16.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "TPS54331D:SOIC127P599X175-8N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "3.5V to 28V Input, 3A, 570kHz Step-Down Converter with Eco-mode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MF" "Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "SOIC-8 Texas Instruments"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Price" "None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SnapEDA_Link" "https://www.snapeda.com/parts/TPS54331D/Texas+Instruments/view-part/?ref=snap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MP" "TPS54331D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=78831&manufacturer=Texas Instruments&part_name=TPS54331D&search_term=None"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Availability" "In Stock"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Check_prices" "https://www.snapeda.com/parts/TPS54331D/Texas+Instruments/view-part/?ref=eda"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "TPS54331D_0_0"
+				(rectangle
+					(start -12.7 -12.7)
+					(end 12.7 12.7)
+					(stroke
+						(width 0.41)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -17.78 10.16 0)
+					(length 5.08)
+					(name "BOOT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 0 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "SS"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "VSENSE"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 10.16 180)
+					(length 5.08)
+					(name "COMP"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -10.16 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 5.08 0)
+					(length 5.08)
+					(name "PH"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -819,327 +1140,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Controller_Board_Symbols:TPS54331D"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at -12.7 13.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Value" "TPS54331D"
-				(at -12.7 -16.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left bottom)
-				)
-			)
-			(property "Footprint" "TPS54331D:SOIC127P599X175-8N"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "3.5V to 28V Input, 3A, 570kHz Step-Down Converter with Eco-mode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MF" "Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Package" "SOIC-8 Texas Instruments"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Price" "None"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "SnapEDA_Link" "https://www.snapeda.com/parts/TPS54331D/Texas+Instruments/view-part/?ref=snap"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "MP" "TPS54331D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Purchase-URL" "https://www.snapeda.com/api/url_track_click_mouser/?unipart_id=78831&manufacturer=Texas Instruments&part_name=TPS54331D&search_term=None"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Availability" "In Stock"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(property "Check_prices" "https://www.snapeda.com/parts/TPS54331D/Texas+Instruments/view-part/?ref=eda"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-				)
-			)
-			(symbol "TPS54331D_0_0"
-				(rectangle
-					(start -12.7 -12.7)
-					(end 12.7 12.7)
-					(stroke
-						(width 0.41)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin input line
-					(at -17.78 10.16 0)
-					(length 5.08)
-					(name "BOOT"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 0 0)
-					(length 5.08)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 7.62 0)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "SS"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 -2.54 0)
-					(length 5.08)
-					(name "VSENSE"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 10.16 180)
-					(length 5.08)
-					(name "COMP"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "PH"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1258,7 +1258,7 @@
 	)
 	(text "VBat (2S - 6S) - 5V"
 		(exclude_from_sim no)
-		(at 120.396 24.892 0)
+		(at 123.698 38.1 0)
 		(effects
 			(font
 				(size 12.7 12.7)
@@ -1842,7 +1842,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0dc087f8-bb59-4dfd-b198-9fc798d4c31e")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR083"
 			(at 110.49 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -1902,7 +1902,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR046")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -1988,20 +1988,24 @@
 		)
 		(property "MPN" "0603WAF1622T5E"
 			(at 166.37 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 166.37 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2099,20 +2103,24 @@
 		)
 		(property "MPN" "0603WAF4222T5E"
 			(at 95.25 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 95.25 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2208,20 +2216,24 @@
 		)
 		(property "MPN" "SRP7050WA-150M"
 			(at 163.83 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "BOURNS"
 			(at 163.83 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2251,7 +2263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1ccf1a01-956b-4c1f-beb1-79094a0d564f")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR086"
 			(at 172.72 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2311,7 +2323,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR049")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)
@@ -2329,7 +2341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24f2dbaf-b61e-4af7-b891-21afa079c30a")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR082"
 			(at 95.25 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2389,7 +2401,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR045")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -2407,7 +2419,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25fc3887-820f-4d01-b7f0-5bc9e538e5f1")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR085"
 			(at 157.48 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -2467,7 +2479,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR048")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -2485,7 +2497,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a89b89a-3921-4345-aa2e-267dc56a7fa2")
-		(property "Reference" "D_2"
+		(property "Reference" "D_1"
 			(at 153.67 75.8824 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,20 +2565,24 @@
 		)
 		(property "MPN" "B340A-E3/61T"
 			(at 151.13 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "VISHAY"
 			(at 151.13 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -2578,7 +2594,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "D_2")
+					(reference "D_1")
 					(unit 1)
 				)
 			)
@@ -2596,7 +2612,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a87751c-5dd4-4ea3-8ea4-2ecdb9153c95")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR088"
 			(at 184.15 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2656,7 +2672,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR051")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -2674,7 +2690,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46381878-6fca-4291-9039-9b6e0a403586")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR089"
 			(at 204.47 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2734,7 +2750,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR052")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -2820,20 +2836,24 @@
 		)
 		(property "MPN" "CL31A226KAHNNNE"
 			(at 172.72 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 172.72 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2931,20 +2951,24 @@
 		)
 		(property "MPN" "CL31A226KAHNNNE"
 			(at 184.15 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 184.15 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -2974,7 +2998,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "627e97e6-3713-47b5-8f18-8ec4002af923")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR081"
 			(at 81.28 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3034,7 +3058,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR044")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -3051,7 +3075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b941e85-bf7c-41c3-ae25-3975bdd31ecf")
-		(property "Reference" "U8"
+		(property "Reference" "U9"
 			(at 139.7 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3214,20 +3238,24 @@
 		)
 		(property "MPN" "TPS54331DR"
 			(at 139.7 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "TI"
 			(at 139.7 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "7"
@@ -3257,7 +3285,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "U8")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -3275,7 +3303,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6bd4c89a-f4e4-42b4-a5cd-9a64204bdf68")
-		(property "Reference" "R_5"
+		(property "Reference" "R_4"
 			(at 207.01 81.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3343,20 +3371,24 @@
 		)
 		(property "MPN" "0603WAF1022T5E"
 			(at 204.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 204.47 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -3368,7 +3400,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "R_5")
+					(reference "R_4")
 					(unit 1)
 				)
 			)
@@ -3386,7 +3418,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80fa480e-f830-48eb-b5cd-26db39d8b857")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR087"
 			(at 173.99 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -3446,7 +3478,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR050")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -3464,7 +3496,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b70cebd-c18b-453a-8eef-dac497efcb7e")
-		(property "Reference" "C_6"
+		(property "Reference" "C_3"
 			(at 170.18 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3532,20 +3564,24 @@
 		)
 		(property "MPN" "0603B182K500NT"
 			(at 166.37 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "FH"
 			(at 166.37 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3557,7 +3593,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "C_6")
+					(reference "C_3")
 					(unit 1)
 				)
 			)
@@ -3575,7 +3611,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a1813c28-90e2-42fc-bc43-b91328660f62")
-		(property "Reference" "D3"
+		(property "Reference" "D4"
 			(at 208.5975 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3641,20 +3677,24 @@
 		)
 		(property "MPN" "SS54"
 			(at 208.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "MDD(Microdiode Semiconductor)"
 			(at 208.28 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3666,7 +3706,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "D3")
+					(reference "D4")
 					(unit 1)
 				)
 			)
@@ -3752,20 +3792,24 @@
 		)
 		(property "MPN" "CL10B103KB8NNNC"
 			(at 81.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 81.28 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3795,7 +3839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b537d5bd-588d-4cdc-929e-35358e96474d")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR080"
 			(at 68.58 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -3855,7 +3899,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR043")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -3873,7 +3917,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7337f52-3f1f-471d-b415-d015eddb8127")
-		(property "Reference" "C_4"
+		(property "Reference" "C_2"
 			(at 121.92 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3941,20 +3985,24 @@
 		)
 		(property "MPN" "CL10B104KB8NNNC"
 			(at 118.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 118.11 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -3966,7 +4014,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "C_4")
+					(reference "C_2")
 					(unit 1)
 				)
 			)
@@ -3984,7 +4032,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bada7dcd-a941-4393-b1a6-95323ab520b0")
-		(property "Reference" "C_7"
+		(property "Reference" "C_4"
 			(at 185.42 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4052,20 +4100,24 @@
 		)
 		(property "MPN" "0603CG121J500NT"
 			(at 181.61 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "FH"
 			(at 181.61 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4077,7 +4129,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "C_7")
+					(reference "C_4")
 					(unit 1)
 				)
 			)
@@ -4163,20 +4215,24 @@
 		)
 		(property "MPN" "CL31A106KAHNNNE"
 			(at 68.58 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 68.58 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4206,7 +4262,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c75443f0-7e71-4599-ab28-c127e7424887")
-		(property "Reference" "C_5"
+		(property "Reference" "C_1"
 			(at 114.3 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4274,20 +4330,24 @@
 		)
 		(property "MPN" "CL10B103KB8NNNC"
 			(at 110.49 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 110.49 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "1"
@@ -4299,7 +4359,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "C_5")
+					(reference "C_1")
 					(unit 1)
 				)
 			)
@@ -4317,7 +4377,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca3a6764-5493-4def-9de5-ca3be1144b6d")
-		(property "Reference" "R_6"
+		(property "Reference" "R_5"
 			(at 207.01 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4385,20 +4445,24 @@
 		)
 		(property "MPN" "0603WAF1911T5E"
 			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 204.47 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -4410,7 +4474,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "R_6")
+					(reference "R_5")
 					(unit 1)
 				)
 			)
@@ -4496,20 +4560,24 @@
 		)
 		(property "MPN" "0603WAF2003T5E"
 			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(property "Manufacturer" "UNI-ROYAL"
 			(at 95.25 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
 			)
 		)
 		(pin "2"
@@ -4539,7 +4607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe344738-5099-4f2f-a6e1-07be8e1a7da9")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR084"
 			(at 151.13 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4599,7 +4667,7 @@
 		(instances
 			(project "Controller-Board"
 				(path "/3925f241-e926-4f70-884f-69ec72b5e7de/fd872796-b3a6-4d8e-b780-a356e72e5f84"
-					(reference "#PWR047")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
